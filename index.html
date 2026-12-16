@@ -120,9 +120,9 @@
 			,{"name":"Kimi" , "url": "https://www.kimi.ai/"}
 			,{"name":"Felo", "url": "https://felo.ai/"}
 			,{"name":"perplexity", "url": "https://www.perplexity.ai/"}
+			,{"name":"Gemini", "url": "https://gemini.google.com/"}
 			,{"name":"Grok" , "url": "https://grok.com/?referrer=website"}
 			,{"name":"Claude" , "url": "https://claude.ai"}
-			//,{"name":"Gemini" , "url": "https://gemini.google.com"}
 		];
 		if(true){ // ai
 			let ai_param_list = [];
@@ -153,7 +153,7 @@
 			$("#ai_default_open").click(function(){
 				ai_data_arr.forEach(function(data, index) {
 					if(data.name == "ChatGPT" 
-						// || data.name == "Kimi" 
+						|| data.name == "Gemini" 
 						|| data.name == "DeepSeek" ) {
 						window.open(data.url , "_blank");
 					}
